@@ -1,3 +1,4 @@
+# Main script of git-practice
 print('Hello, team')
 
 def greet(name):
